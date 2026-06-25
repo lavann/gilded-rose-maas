@@ -1,3 +1,11 @@
+      *> ============================================================
+      *> Gilded Rose — rule map (WU4, behaviour-preserving documentation)
+      *> normal: -1/day (see HAZARD-1: post-sell-by 2nd decrement omitted)
+      *> Aged Brie: +1, +2 after sell-by, cap 50
+      *> Sulfuras: legendary, fixed (HAZARD-2: odd sell-in<0 guard)
+      *> Backstage: +1; +2 <=10d; +3 <=5d; ->0 after concert
+      *> Change gated behind golden-master (WU1). See docs/business-rules.md
+      *> ============================================================
 program-id. GildedRose as "GildedRose".
 
 environment division.
